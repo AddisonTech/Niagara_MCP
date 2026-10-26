@@ -1,6 +1,7 @@
 /*
  * Copyright 2026 niagaramcp contributors.
  * Licensed under the Apache License, Version 2.0.
+ * Modified 2026 by Addison Smith: works on the file-based alarm database.
  */
 package com.niagaramcp.server.tools;
 

@@ -7,8 +7,15 @@ This repository is an import of the open-source **niagaramcp** project.
 - Import date: 2026-09-28
 - License: Apache License 2.0 (see [LICENSE](LICENSE))
 
-Upstream files are carried over unchanged, including LICENSE, README and all
-copyright notices. Upstream git history was not imported.
+Upstream files are carried over unchanged, including LICENSE and all copyright
+notices, except for these:
+
+- `README.md`: an import note added at the top.
+- `GetActiveAlarmsTool.java` and `GetAlarmHistoryTool.java`: the alarm tools
+  fixed for the file-based alarm database (commit 4951f32). Each carries a
+  modification notice in its header.
+
+Upstream git history was not imported.
 
 To pull in upstream changes:
 

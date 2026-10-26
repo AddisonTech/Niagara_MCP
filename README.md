@@ -1,3 +1,16 @@
+> **About this repo.** This is an import of
+> [mefodiytr/niagaramcp](https://github.com/mefodiytr/niagaramcp) v0.5.3,
+> Apache License 2.0. The project and everything below this note are
+> upstream's work. This repo adds a standalone Gradle build for Niagara 4.14
+> and 4.15 ([BUILDING.md](BUILDING.md)), a fix for the alarm tools on the
+> file-based alarm database, and safety notes for copied stations
+> ([docs/SAFETY.md](docs/SAFETY.md)). Import details are in
+> [UPSTREAM.md](UPSTREAM.md).
+>
+> The server is not read-only. Alongside its read tools it ships `writePoint`
+> and the station-editing tools listed below, so treat the bearer token as
+> write access to the station.
+
 # niagaramcp — MCP server for Tridium Niagara
 
 > **MCP (Model Context Protocol) server for Tridium Niagara stations.**
